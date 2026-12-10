@@ -1,0 +1,194 @@
+{
+  "meta": {
+    "name": "Prisca Christopher Tarimo",
+    "shortName": "Prisca C. Tarimo",
+    "roles": ["Marketing & Communications", "Digital Content", "Public Relations"],
+    "location": "Dar es Salaam, Tanzania",
+    "timeZone": "Africa/Dar_es_Salaam",
+    "issue": "Portfolio, Issue Nº 01 / 2026",
+    "siteUrl": "",
+    "email": "Tarimoprisca99@gmail.com",
+    "phoneDisplay": "+255 748 547 864",
+    "phoneTel": "+255748547864",
+    "whatsapp": "https://wa.me/255748547864",
+    "portrait": "prisca-portrait.png",
+    "portraitAlt": "Portrait of Prisca Christopher Tarimo",
+    "cv": {
+      "path": "cv/prisca-tarimo.pdf",
+      "available": false
+    }
+  },
+  "statement": {
+    "lines": ["Events, Guests,", "Communication."],
+    "intro": "Marketing and Public Relations student at the Tanzania Institute of Accountancy (TIA), with four months of industrial training in the marketing team at the Arusha International Conference Centre (AICC)."
+  },
+  "stats": [
+    { "value": 4, "prefix": "", "label": "Months of industrial training" },
+    { "value": 6, "prefix": "~", "label": "International conferences & marketing events" },
+    { "value": 2, "prefix": "", "label": "Languages — Swahili & English" },
+    { "value": 9, "prefix": "", "label": "Digital & office tools" }
+  ],
+  "profile": {
+    "paragraphs": [
+      "Marketing and Public Relations student at the Tanzania Institute of Accountancy (TIA), with four months of industrial training in the marketing team at the Arusha International Conference Centre (AICC).",
+      "Supported approximately six international conferences and marketing events, assisting guests and participants and working with colleagues to support event activities and attendee experience. Interested in digital marketing, social media communication, content creation, campaign planning and public relations.",
+      "Brings interpersonal communication, teamwork and a willingness to develop practical digital marketing and communications skills. Seeking an entry-level Marketing Assistant, Communications Assistant or Digital Marketing Intern opportunity."
+    ],
+    "facts": [
+      { "label": "Based in", "value": "Dar es Salaam, Tanzania" },
+      { "label": "Studying", "value": "Marketing & Public Relations — TIA" },
+      { "label": "Trained at", "value": "Marketing team — AICC" },
+      { "label": "Interests", "value": "Digital marketing · Social media · Content creation · Campaign planning · PR" },
+      { "label": "Seeking", "value": "Entry-level Marketing Assistant / Communications Assistant / Digital Marketing Intern" }
+    ]
+  },
+  "skills": [
+    {
+      "name": "Event support",
+      "detail": "On-site help during conferences and marketing events, including guest flow and event activities."
+    },
+    {
+      "name": "Guest & customer relations",
+      "detail": "Welcoming participants and responding to requests politely and professionally."
+    },
+    {
+      "name": "Stakeholder communication",
+      "detail": "Speaking with guests from different countries and backgrounds."
+    },
+    {
+      "name": "Teamwork",
+      "detail": "Working with the marketing team so event activities and the attendee experience hold together."
+    }
+  ],
+  "tools": [
+    "Graphic design",
+    "Canva",
+    "CapCut",
+    "Microsoft Word",
+    "Microsoft Excel",
+    "Microsoft PowerPoint",
+    "ChatGPT",
+    "Claude",
+    "Grammarly"
+  ],
+  "experience": [
+    {
+      "role": "Marketing Team Trainee",
+      "tag": "Industrial Training",
+      "org": "Arusha International Conference Centre (AICC)",
+      "unit": "Marketing and Public Relations",
+      "start": "2026-08",
+      "end": "2026-11",
+      "startLabel": "August 2026",
+      "endLabel": "November 2026",
+      "points": [
+        "Supported the marketing team during approximately six international conferences and marketing events over a four-month industrial training period.",
+        "Welcomed and assisted guests and participants, responding to their requests politely and professionally.",
+        "Worked with team members to support event activities and contribute to a positive attendee experience.",
+        "Communicated with guests from different countries and backgrounds, developing cross-cultural communication and guest-relations experience.",
+        "Recorded industrial training activities in the practical training logbook."
+      ]
+    }
+  ],
+  "work": [
+    {
+      "title": "Guest support at international conferences",
+      "type": "Event support",
+      "year": "2026",
+      "mark": "AICC",
+      "caption": "Arusha International Conference Centre",
+      "image": null,
+      "alt": "Prisca Tarimo assisting guests at the Arusha International Conference Centre",
+      "summary": "Four months with the marketing team at the Arusha International Conference Centre, assisting guests and participants across about six international conferences and marketing events."
+    },
+    {
+      "title": "Conference Registration & Attendee Management",
+      "type": "Event support",
+      "year": "2026",
+      "mark": "REG",
+      "caption": "AICC — Registration desk",
+      "image": null,
+      "alt": "Conference registration desk",
+      "summary": "Managed registration desk for international conferences, checking in attendees, distributing materials, and resolving attendee inquiries with professionalism and efficiency."
+    },
+    {
+      "title": "Speaker & Guest Coordination",
+      "type": "Event support",
+      "year": "2026",
+      "mark": "SPK",
+      "caption": "AICC — Speakers & guests",
+      "image": null,
+      "alt": "Speaker coordination",
+      "summary": "Coordinated with speakers and guest speakers, managed their schedules, ensured technical requirements were met, and provided on-site support during presentations."
+    },
+    {
+      "title": "Workshop Facilitation Support",
+      "type": "Event support",
+      "year": "2026",
+      "mark": "WSH",
+      "caption": "AICC — Workshops",
+      "image": null,
+      "alt": "Workshop facilitation",
+      "summary": "Assisted in workshop facilitation, managed participant groups, distributed workshop materials, and ensured smooth running of breakout sessions across multiple conferences."
+    }
+  ],
+  "education": [
+    {
+      "school": "Tanzania Institute of Accountancy (TIA)",
+      "qualification": "Marketing and Public Relations",
+      "start": "2024",
+      "end": null,
+      "label": "2024 – Present"
+    },
+    {
+      "school": "Arusha Secondary School",
+      "qualification": "Advanced Certificate of Secondary Education (ACSEE)",
+      "start": "2021",
+      "end": "2023",
+      "label": "2021 – 2023"
+    },
+    {
+      "school": "Themi Secondary School",
+      "qualification": "Certificate of Secondary Education (CSEE)",
+      "start": "2017",
+      "end": "2020",
+      "label": "2017 – 2020"
+    }
+  ],
+  "languages": [
+    { "name": "Swahili", "level": "Fluent", "width": 0.96 },
+    { "name": "English", "level": "Good", "width": 0.8 }
+  ],
+  "blog": [
+    {
+      "title": "Event Marketing 101: Lessons from AICC Conferences",
+      "date": "November 2026",
+      "excerpt": "Reflecting on four months supporting six international conferences at the Arusha International Conference Centre. Key takeaways on guest flow, stakeholder communication, and creating memorable attendee experiences.",
+      "image": "og-image.png",
+      "alt": "Conference event scene"
+    },
+    {
+      "title": "Digital Content Repurposing Strategies",
+      "date": "October 2026",
+      "excerpt": "How to get more value from your event content. Strategies for repurposing conference presentations, photos, and attendee feedback across social media, newsletters, and case studies.",
+      "image": "og-image.png",
+      "alt": "Graphic showing content repurposing"
+    },
+    {
+      "title": "Public Relations in the Digital Age",
+      "date": "September 2026",
+      "excerpt": "Blending traditional PR principles with modern digital tactics. Insights from working with international guests and conferences, and how to build meaningful media relationships online.",
+      "image": "og-image.png",
+      "alt": "PR and digital communication symbols"
+    }
+  ],
+  "contactForm": {
+    "endpoint": "https://formspree.io/f/abc123def456",
+    "fields": ["name", "email", "topic", "message"],
+    "topics": ["General", "Role enquiry", "Referee request"],
+    "instructions": {
+      "formspree": "1. Go to formspree.io and sign up for a free account. 2. Create a new form and copy the endpoint URL (it looks like https://formspree.io/f/abc123def456). 3. Replace the value below with your actual endpoint. 4. Set the form's allowed email addresses in your Formspree dashboard to restrict who can message you.",
+      "netlify": "1. Deploy your site to Netlify. 2. Go to Site Settings → Forms. 3. Enable Netlify Forms on the contact form. 4. No endpoint change needed — Netlify automatically collects submissions."
+    }
+  }
+}

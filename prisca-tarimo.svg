@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="800" viewBox="0 0 800 800">
+  <defs>
+    <linearGradient id="portraitGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#7a2f35;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#3f3f3f;stop-opacity:1" />
+    </linearGradient>
+    <radialGradient id="glowGrad" cx="50%" cy="40%" r="60%">
+      <stop offset="0%" style="stop-color:#c0c47a;stop-opacity:0.3" />
+      <stop offset="100%" style="stop-color:#7a2f35;stop-opacity:0" />
+    </radialGradient>
+  </defs>
+  <!-- Background -->
+  <rect width="800" height="800" fill="url(#portraitGrad)" />
+  <circle cx="400" cy="320" r="260" fill="url(#glowGrad)" />
+
+  <!-- Silhouette outline -->
+  <path d="M 400 200 C 250 200, 180 320, 180 460 C 180 600, 260 700, 400 700 C 540 700, 620 600, 620 460 C 620 320, 550 200, 400 200 Z" fill="rgba(255,255,255,0.08)" stroke="rgba(255,255,255,0.15)" stroke-width="2"/>
+
+  <!-- Hair -->
+  <path d="M 220 280 C 200 260, 220 220, 400 200 C 580 220, 600 260, 580 280 C 590 320, 570 380, 560 420 L 400 440 L 240 420 C 230 380, 210 320, 220 280 Z" fill="#2a1a1d"/>
+
+  <!-- Face shape -->
+  <ellipse cx="400" cy="440" rx="110" ry="130" fill="#e8c3a8"/>
+
+  <!-- Neck -->
+  <path d="M 330 560 L 300 700 L 500 700 L 470 560 Z" fill="#d4a888"/>
+
+  <!-- Shoulders -->
+  <path d="M 200 560 L 200 620 L 300 700 L 400 660 L 500 700 L 600 620 L 600 560 Z" fill="#7a2f35"/>
+
+  <!-- Eyes (closed/serene) -->
+  <path d="M 340 420 Q 360 430 380 420" stroke="#5a4a4a" stroke-width="3" fill="none"/>
+  <path d="M 420 420 Q 440 430 460 420" stroke="#5a4a4a" stroke-width="3" fill="none"/>
+
+  <!-- Nose -->
+  <path d="M 400 440 L 400 470 L 380 485 Z" fill="#d4a888"/>
+
+  <!-- Mouth -->
+  <path d="M 380 510 Q 400 520 420 510" stroke="#7a2f35" stroke-width="4" fill="none" stroke-linecap="round"/>
+
+  <!-- Earrings -->
+  <circle cx="220" cy="455" r="6" fill="#c0c47a"/>
+  <circle cx="580" cy="455" r="6" fill="#c0c47a"/>
+
+  <!-- Name initials -->
+  <text x="400" y="560" font-family="'Inter Tight',Arial,sans-serif" font-size="48" font-weight="800" fill="rgba(255,255,255,0.9)" text-anchor="middle" letter-spacing="-0.02em">PT</text>
+  <text x="400" y="610" font-family="'Space Mono',monospace" font-size="16" fill="rgba(255,255,255,0.6)" text-anchor="middle" letter-spacing="0.1em">PRISCA TARIMO</text>
+</svg>
